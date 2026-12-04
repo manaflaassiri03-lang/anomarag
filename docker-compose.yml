@@ -1,0 +1,34 @@
+services:
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.15.3
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+      - ES_JAVA_OPTS=-Xms1g -Xmx1g
+    ports: ["9200:9200"]
+    volumes: [esdata:/usr/share/elasticsearch/data]
+    healthcheck:
+      test: ["CMD-SHELL", "curl -s http://localhost:9200/_cluster/health | grep -qv red"]
+      interval: 10s
+      retries: 30
+
+  ollama:
+    image: ollama/ollama:latest
+    ports: ["11434:11434"]
+    volumes: [ollama:/root/.ollama]
+
+  app:
+    build: .
+    environment:
+      - ES_URL=http://elasticsearch:9200
+      - OLLAMA_URL=http://host.docker.internal:11434
+      - LLM_MODEL=${LLM_MODEL:-llama3.2:3b}
+      - EMBED_MODEL=${EMBED_MODEL:-bge-m3}
+    ports: ["8501:8501"]
+    depends_on:
+      elasticsearch: {condition: service_healthy}
+      ollama: {condition: service_started}
+
+volumes:
+  esdata:
+  ollama:

@@ -1,0 +1,410 @@
+[
+  {
+    "type": "identifiant",
+    "question": "Quelle est la cause de l'anomalie ANO-0099 ?",
+    "attendus": [
+      "ANO-0099"
+    ]
+  },
+  {
+    "type": "identifiant",
+    "question": "Quelle est la cause de l'anomalie ANO-0108 ?",
+    "attendus": [
+      "ANO-0108"
+    ]
+  },
+  {
+    "type": "identifiant",
+    "question": "Quelle est la cause de l'anomalie ANO-0011 ?",
+    "attendus": [
+      "ANO-0011"
+    ]
+  },
+  {
+    "type": "identifiant",
+    "question": "Quelle est la cause de l'anomalie ANO-0067 ?",
+    "attendus": [
+      "ANO-0067"
+    ]
+  },
+  {
+    "type": "identifiant",
+    "question": "Quelle est la cause de l'anomalie ANO-0131 ?",
+    "attendus": [
+      "ANO-0131"
+    ]
+  },
+  {
+    "type": "identifiant",
+    "question": "Quelle est la cause de l'anomalie ANO-0125 ?",
+    "attendus": [
+      "ANO-0125"
+    ]
+  },
+  {
+    "type": "identifiant",
+    "question": "Quelle est la cause de l'anomalie ANO-0104 ?",
+    "attendus": [
+      "ANO-0104"
+    ]
+  },
+  {
+    "type": "identifiant",
+    "question": "Quelle est la cause de l'anomalie ANO-0078 ?",
+    "attendus": [
+      "ANO-0078"
+    ]
+  },
+  {
+    "type": "identifiant",
+    "question": "Quelle est la cause de l'anomalie ANO-0123 ?",
+    "attendus": [
+      "ANO-0123"
+    ]
+  },
+  {
+    "type": "identifiant",
+    "question": "Quelle est la cause de l'anomalie ANO-0092 ?",
+    "attendus": [
+      "ANO-0092"
+    ]
+  },
+  {
+    "type": "code_article",
+    "question": "Quelles anomalies concernent le code article ART-93810 ?",
+    "attendus": [
+      "ANO-0003",
+      "ANO-0004",
+      "ANO-0008",
+      "ANO-0013",
+      "ANO-0020",
+      "ANO-0021",
+      "ANO-0031",
+      "ANO-0032",
+      "ANO-0045",
+      "ANO-0144"
+    ]
+  },
+  {
+    "type": "code_article",
+    "question": "Quelles anomalies concernent le code article ART-24592 ?",
+    "attendus": [
+      "ANO-0005",
+      "ANO-0025",
+      "ANO-0027",
+      "ANO-0041",
+      "ANO-0048",
+      "ANO-0063",
+      "ANO-0071",
+      "ANO-0072",
+      "ANO-0093"
+    ]
+  },
+  {
+    "type": "code_article",
+    "question": "Quelles anomalies concernent le code article ART-87397 ?",
+    "attendus": [
+      "ANO-0026",
+      "ANO-0046",
+      "ANO-0088",
+      "ANO-0091",
+      "ANO-0106",
+      "ANO-0134",
+      "ANO-0140",
+      "ANO-0142"
+    ]
+  },
+  {
+    "type": "code_article",
+    "question": "Quelles anomalies concernent le code article ART-22280 ?",
+    "attendus": [
+      "ANO-0012",
+      "ANO-0024",
+      "ANO-0067",
+      "ANO-0069",
+      "ANO-0090",
+      "ANO-0122"
+    ]
+  },
+  {
+    "type": "code_article",
+    "question": "Quelles anomalies concernent le code article ART-39256 ?",
+    "attendus": [
+      "ANO-0037",
+      "ANO-0058",
+      "ANO-0079",
+      "ANO-0094",
+      "ANO-0096",
+      "ANO-0108",
+      "ANO-0118",
+      "ANO-0135",
+      "ANO-0145"
+    ]
+  },
+  {
+    "type": "code_article",
+    "question": "Quelles anomalies concernent le code article ART-14165 ?",
+    "attendus": [
+      "ANO-0009",
+      "ANO-0040",
+      "ANO-0054",
+      "ANO-0060",
+      "ANO-0070",
+      "ANO-0083",
+      "ANO-0098",
+      "ANO-0109",
+      "ANO-0130"
+    ]
+  },
+  {
+    "type": "code_article",
+    "question": "Quelles anomalies concernent le code article ART-46048 ?",
+    "attendus": [
+      "ANO-0028",
+      "ANO-0039",
+      "ANO-0050",
+      "ANO-0057",
+      "ANO-0104",
+      "ANO-0126",
+      "ANO-0137"
+    ]
+  },
+  {
+    "type": "code_article",
+    "question": "Quelles anomalies concernent le code article ART-13905 ?",
+    "attendus": [
+      "ANO-0043",
+      "ANO-0049",
+      "ANO-0053",
+      "ANO-0078",
+      "ANO-0084",
+      "ANO-0086",
+      "ANO-0148"
+    ]
+  },
+  {
+    "type": "semantique",
+    "question": "Pourquoi la puissance d'émission chute-t-elle quand il fait chaud ?",
+    "attendus": [
+      "ANO-0001",
+      "ANO-0002",
+      "ANO-0021",
+      "ANO-0027",
+      "ANO-0048",
+      "ANO-0071",
+      "ANO-0088",
+      "ANO-0107",
+      "ANO-0139",
+      "ANO-0140",
+      "ANO-0146"
+    ]
+  },
+  {
+    "type": "semantique",
+    "question": "Quel problème de perte de synchro a été vu sur le récepteur ?",
+    "attendus": [
+      "ANO-0003",
+      "ANO-0005",
+      "ANO-0007",
+      "ANO-0034",
+      "ANO-0037",
+      "ANO-0041",
+      "ANO-0043",
+      "ANO-0051",
+      "ANO-0074",
+      "ANO-0083",
+      "ANO-0090",
+      "ANO-0097",
+      "ANO-0108",
+      "ANO-0115",
+      "ANO-0121",
+      "ANO-0123",
+      "ANO-0131",
+      "ANO-0132",
+      "ANO-0135",
+      "ANO-0147"
+    ]
+  },
+  {
+    "type": "semantique",
+    "question": "Y a-t-il eu des problèmes liés aux radiations sur le FPGA ?",
+    "attendus": [
+      "ANO-0010",
+      "ANO-0012",
+      "ANO-0016",
+      "ANO-0018",
+      "ANO-0026",
+      "ANO-0031",
+      "ANO-0036",
+      "ANO-0040",
+      "ANO-0044",
+      "ANO-0045",
+      "ANO-0053",
+      "ANO-0055",
+      "ANO-0061",
+      "ANO-0068",
+      "ANO-0069",
+      "ANO-0112",
+      "ANO-0116",
+      "ANO-0130",
+      "ANO-0142"
+    ]
+  },
+  {
+    "type": "semantique",
+    "question": "Pourquoi des télécommandes sont-elles rejetées avec un signal faible ?",
+    "attendus": [
+      "ANO-0009",
+      "ANO-0017",
+      "ANO-0020",
+      "ANO-0023",
+      "ANO-0062",
+      "ANO-0072",
+      "ANO-0094",
+      "ANO-0106",
+      "ANO-0113",
+      "ANO-0127",
+      "ANO-0138"
+    ]
+  },
+  {
+    "type": "semantique",
+    "question": "Quel est le problème de courant d'appel à la mise sous tension ?",
+    "attendus": [
+      "ANO-0014",
+      "ANO-0019",
+      "ANO-0039",
+      "ANO-0047",
+      "ANO-0050",
+      "ANO-0056",
+      "ANO-0067",
+      "ANO-0085",
+      "ANO-0087",
+      "ANO-0095",
+      "ANO-0096",
+      "ANO-0101",
+      "ANO-0103",
+      "ANO-0118",
+      "ANO-0119",
+      "ANO-0122",
+      "ANO-0124",
+      "ANO-0128"
+    ]
+  },
+  {
+    "type": "semantique",
+    "question": "Des soudures ont-elles cassé pendant les essais mécaniques ?",
+    "attendus": [
+      "ANO-0008",
+      "ANO-0011",
+      "ANO-0025",
+      "ANO-0030",
+      "ANO-0033",
+      "ANO-0046",
+      "ANO-0049",
+      "ANO-0063",
+      "ANO-0070",
+      "ANO-0076",
+      "ANO-0079",
+      "ANO-0080",
+      "ANO-0081",
+      "ANO-0104",
+      "ANO-0111",
+      "ANO-0129",
+      "ANO-0143",
+      "ANO-0150"
+    ]
+  },
+  {
+    "type": "semantique",
+    "question": "Le logiciel embarqué peut-il planter quand on envoie trop de commandes ?",
+    "attendus": [
+      "ANO-0006",
+      "ANO-0024",
+      "ANO-0028",
+      "ANO-0029",
+      "ANO-0042",
+      "ANO-0052",
+      "ANO-0054",
+      "ANO-0058",
+      "ANO-0064",
+      "ANO-0065",
+      "ANO-0066",
+      "ANO-0082",
+      "ANO-0102",
+      "ANO-0105",
+      "ANO-0110",
+      "ANO-0114",
+      "ANO-0120",
+      "ANO-0137",
+      "ANO-0144",
+      "ANO-0148",
+      "ANO-0149"
+    ]
+  },
+  {
+    "type": "semantique",
+    "question": "Pourquoi l'adaptation de l'antenne se dégrade-t-elle après les cycles thermiques ?",
+    "attendus": [
+      "ANO-0073",
+      "ANO-0077",
+      "ANO-0084",
+      "ANO-0086",
+      "ANO-0089",
+      "ANO-0098",
+      "ANO-0145"
+    ]
+  },
+  {
+    "type": "semantique",
+    "question": "D'où viennent les températures fausses dans la télémesure ?",
+    "attendus": [
+      "ANO-0004",
+      "ANO-0013",
+      "ANO-0015",
+      "ANO-0022",
+      "ANO-0035",
+      "ANO-0059",
+      "ANO-0060",
+      "ANO-0078",
+      "ANO-0092",
+      "ANO-0109",
+      "ANO-0117",
+      "ANO-0136"
+    ]
+  },
+  {
+    "type": "semantique",
+    "question": "Avons-nous reçu des composants non conformes d'un fournisseur ?",
+    "attendus": [
+      "ANO-0032",
+      "ANO-0038",
+      "ANO-0057",
+      "ANO-0075",
+      "ANO-0091",
+      "ANO-0093",
+      "ANO-0099",
+      "ANO-0100",
+      "ANO-0125",
+      "ANO-0126",
+      "ANO-0133",
+      "ANO-0134",
+      "ANO-0141"
+    ]
+  },
+  {
+    "type": "hors_sujet",
+    "question": "Quel est le chiffre d'affaires de l'entreprise en 2025 ?",
+    "attendus": []
+  },
+  {
+    "type": "hors_sujet",
+    "question": "Qui a gagné la Coupe du monde de football 2018 ?",
+    "attendus": []
+  },
+  {
+    "type": "hors_sujet",
+    "question": "Quelle est la procédure de congés payés ?",
+    "attendus": []
+  }
+]
