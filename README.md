@@ -333,6 +333,6 @@ Pour des réponses factuelles et reproductibles.
 
 ## 12. Auteur
 
-**Ton Prénom Nom** · [GitHub @manaflaassiri03-lang](https://github.com/manaflaassiri03-lang)
+ · [GitHub @manaflaassiri03-lang](https://github.com/manaflaassiri03-lang)
 
 Projet réalisé pour mettre en pratique la mise en œuvre d'une architecture RAG multi-agents sur des données industrielles : Elasticsearch, LLM locaux, agents, évaluation et déploiement Docker.
